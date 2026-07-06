@@ -1,0 +1,6 @@
+{
+  "name": "Apex Diagnostic Center",
+  "description": "A premium, NABL-certified diagnostic and laboratory healthcare website designed for booking diagnostic tests, health checkups, and home collections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

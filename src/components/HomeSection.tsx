@@ -133,7 +133,7 @@ export default function HomeSection({ onOpenBooking, onNavigateToTab }: HomeSect
             <div className="absolute -inset-1 rounded-2xl bg-gradient-to-tr from-[#0F6CBD] to-teal-400 opacity-20 blur-xl" />
             <div className="relative bg-white p-2.5 rounded-2xl shadow-xl border border-gray-100">
               <img 
-                src="/src/assets/images/medical_diagnostics_hero_1783332835128.jpg" 
+                src="/images/medical_diagnostics_hero_1783332835128.jpg" 
                 alt="Apex NABL Accredited Automated Hematology Lab" 
                 className="rounded-xl w-full object-cover h-[350px] sm:h-[400px] shadow-sm"
                 referrerPolicy="no-referrer"

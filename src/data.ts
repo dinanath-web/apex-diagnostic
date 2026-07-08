@@ -237,7 +237,7 @@ export const SERVICES: Service[] = [
     name: 'Advanced Pathology & Blood Tests',
     description: 'NABL accredited molecular pathology, hematology, and biochemistry test panels.',
     longDescription: 'Our pathology department utilizes automated analyzers connected with state-of-the-art laboratory information management systems (LIMS) to ensure zero human-transcription errors. We offer thousands of pathology parameters spanning routine blood screens to high-end cancer markers and genetic studies.',
-    bannerImage: '/src/assets/images/pathology_service_banner_1783333192954.jpg',
+    bannerImage: '/images/pathology_service_banner_1783333192954.jpg',
     benefits: [
       '100% automated processing for high accuracy',
       'Triple-level pathology validation',
@@ -256,7 +256,7 @@ export const SERVICES: Service[] = [
     name: 'High-Resolution 3T MRI Scan',
     description: 'Quiet, premium 3 Tesla Magnetic Resonance Imaging for high definition neurological and musculoskeletal imaging.',
     longDescription: 'Experience superior detail and elevated patient comfort with our state-of-the-art 3 Tesla Silent MRI system. This class-leading equipment offers ultra-high resolution imaging of the brain, spine, joints, and soft tissues with significantly reduced scan times and an extra-wide bore to minimize claustrophobia.',
-    bannerImage: '/src/assets/images/mri_service_banner_1783333208527.jpg',
+    bannerImage: '/images/mri_service_banner_1783333208527.jpg',
     benefits: [
       'Silent scan software reduces acoustic noise by 90%',
       'Exceptional diagnostic clarity for delicate neurological and spine structures',
@@ -275,7 +275,7 @@ export const SERVICES: Service[] = [
     name: '128-Slice Low-Dose CT Scan',
     description: 'Ultra-fast computed tomography with up to 80% reduced radiation dosage and multi-planar medical reconstructions.',
     longDescription: 'Our advanced 128-slice CT scanner delivers stunning multi-dimensional views of internal organs and vascular structures in seconds. Armed with AI-powered iterative reconstruction algorithms, it ensures pristine diagnostic image quality while reducing radiation exposure to the absolute minimum necessary.',
-    bannerImage: '/src/assets/images/ct_service_banner_1783333224642.jpg',
+    bannerImage: '/images/ct_service_banner_1783333224642.jpg',
     benefits: [
       'Ultra-rapid scanning: Full thorax/abdomen scan in less than 5 seconds',
       'Low-dose software reduces radiation exposure by up to 80%',
@@ -294,7 +294,7 @@ export const SERVICES: Service[] = [
     name: 'Premium 4D Color Ultrasound',
     description: 'High-definition abdominal, pelvic, cardiac, and obstetric ultrasound with color Doppler flow mapping.',
     longDescription: 'Our ultrasound division is equipped with high-end premium color Doppler scanners. We perform a wide suite of general abdominal, pelvic, musculoskeletal, vascular doppler, and high-risk pregnancy 3D/4D obstetric evaluations under the strict guidance of board-certified radiologists.',
-    bannerImage: '/src/assets/images/ultrasound_service_banner_1783333236486.jpg',
+    bannerImage: '/images/ultrasound_service_banner_1783333236486.jpg',
     benefits: [
       'Real-time vascular color flow analysis',
       'Radiologist-performed scan for immediate expert judgment',
@@ -351,7 +351,7 @@ export const SERVICES: Service[] = [
     name: 'Premium Home Sample Collection',
     description: 'Safe, hygienic blood and urine collection at your doorstep by certified phlebotomists.',
     longDescription: 'Enjoy diagnostic convenience without compromising on clinical quality. Our Home Sample Collection service deploys trained, NABL-certified phlebotomists directly to your residence or office. Samples are safely sealed in temperature-controlled transport bags with live barcode tagging to guarantee sample integrity.',
-    bannerImage: '/src/assets/images/home_collection_banner_1783333249935.jpg',
+    bannerImage: '/images/home_collection_banner_1783333249935.jpg',
     benefits: [
       'Highly professional, gentle, and certified collection experts',
       'Strict cold-chain logistics ensures sample preservation',
@@ -458,42 +458,42 @@ export const GALLERY: GalleryItem[] = [
     id: 'g-1',
     title: 'NABL Certified Hematology Lab',
     category: 'Laboratory',
-    imageUrl: '/src/assets/images/hematology_lab_g1_1783332848897.jpg',
+    imageUrl: '/images/hematology_lab_g1_1783332848897.jpg',
     description: 'Fully automated diagnostic pipelines utilizing Roche and Beckman Coulter processing nodes.'
   },
   {
     id: 'g-2',
     title: 'Silent 3T Wide-Bore MRI Room',
     category: 'Equipment',
-    imageUrl: 'https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&q=80&w=600',
+    imageUrl: '/images/mri_room_g2_1783489689666.jpg',
     description: 'Our premium quiet imaging suite designed for stress-free neurological and skeletal scans.'
   },
   {
     id: 'g-3',
     title: 'Executive Lounge & Reception',
     category: 'Reception',
-    imageUrl: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=600',
+    imageUrl: '/images/lounge_reception_g3_1783489703491.jpg',
     description: 'Comfortable waiting area with complimentary hot tea, coffee, Wi-Fi, and personalized billing.'
   },
   {
     id: 'g-4',
     title: 'Sterile Sample Collection Bay',
     category: 'Testing Rooms',
-    imageUrl: '/src/assets/images/phlebotomy_bay_g4_1783332861632.jpg',
+    imageUrl: '/images/phlebotomy_bay_g4_1783332861632.jpg',
     description: 'Individually partitioned blood drawing units designed for maximum hygiene and patient privacy.'
   },
   {
     id: 'g-5',
     title: 'Radiologist Consultation Room',
     category: 'Staff',
-    imageUrl: '/src/assets/images/radiology_consultation_g5_1783332875664.jpg',
+    imageUrl: '/images/radiology_consultation_g5_1783332875664.jpg',
     description: 'Our senior radiologists reviewing ultra-high-resolution CT reconstructions in real-time.'
   },
   {
     id: 'g-6',
     title: '128-Slice Low-Dose CT System',
     category: 'Equipment',
-    imageUrl: 'https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=600',
+    imageUrl: '/images/ct_scanner_g6_1783489716631.jpg',
     description: 'Advanced helical scanner delivering multi-planar views with up to 80% dosage reduction.'
   }
 ];
